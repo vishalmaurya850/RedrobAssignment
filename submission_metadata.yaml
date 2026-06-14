@@ -1,0 +1,75 @@
+# ============================================================================
+# Team identity
+# ============================================================================
+
+primary_contact:
+  name: "Vishal Maurya"
+  email: "vishalmaurya850@gmail.com"
+  phone: "+91-9628525211"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/vishalmaurya850/RedrobAssignment.git"   # TODO: must be reachable
+sandbox_link: "redrobassignment.streamlit.app"  # TODO: working hosted demo
+
+reproduce_command: "python rank.py --candidates ./India_runs_data_and_ai_challenge/candidates.jsonl --out ./submission.csv"
+# Single command that produces submission.csv. Runs end-to-end on CPU, no
+# network, well within the 5-minute / 16 GB budget (~85s on the full 100K pool).
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local Windows machine"   # TODO: adjust if reproduced elsewhere
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11+"
+  os: "Windows 11"                     # TODO: adjust to the machine used
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false      # ranking runs standalone; precompute.py is optional
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration  (transparency only — not penalized)
+# ============================================================================
+ai_tools_used:
+  - "Claude"
+
+ai_usage_summary: |
+  Built with the Claude using a spec-driven workflow:
+  requirements and design were authored first, then the deterministic ranking
+  pipeline was implemented and reviewed component by component. No candidate
+  data was sent to any hosted LLM, and the ranking step itself makes no LLM or
+  network calls.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  Deterministic, evidence-based ranker (no LLM at ranking time). A curated
+  Requirement_Model encodes the JD's must-haves, nice-to-haves, disqualifiers,
+  experience band, and location preferences. Each candidate is scored across
+  five normalized components — title/career alignment (highest weight), skills
+  (only counted when corroborated by a held title, which defeats keyword
+  stuffers), experience-band fit, education tier, and location — then a bounded
+  behavioral modifier (recruiter response rate + last-active recency) nudges
+  the score without overriding a genuine-fit gap. A Honeypot_Detector flags
+  internally impossible profiles (tenure/skill durations exceeding elapsed
+  time/total experience) and uncorroborated keyword-stuffers; honeypots are
+  excluded from the top 100. Disqualified candidates are floored below all
+  clean ones. Output is sorted by (score desc, candidate_id asc), takes the top
+  100, renormalizes to non-increasing scores, and attaches a unique,
+  fact-grounded reasoning string. Fully deterministic (no RNG/clock; present
+  date derived from the pool), ~85s for 100K candidates on CPU.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

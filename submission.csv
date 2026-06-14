@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0027801,1,0.950967,NLP Engineer with 7.4 yrs; 7 AI core skills; response rate 0.65.
+CAND_0033861,2,0.844036,Senior NLP Engineer with 8.0 yrs; 10 AI core skills; response rate 0.16.
+CAND_0055960,3,0.829190,AI Specialist with 4.9 yrs; 2 AI core skills; response rate 0.89.
+CAND_0011432,4,0.822903,Senior Data Scientist with 7.6 yrs; 2 AI core skills; response rate 0.67.
+CAND_0099401,5,0.820510,NLP Engineer with 7.7 yrs; 7 AI core skills; response rate 0.42.
+CAND_0025640,6,0.784127,AI Research Engineer with 5.6 yrs; 7 AI core skills; response rate 0.87.
+CAND_0033911,7,0.756647,Data Scientist with 6.9 yrs; 4 AI core skills; response rate 0.76.
+CAND_0066248,8,0.752315,Analytics Engineer with 6.4 yrs; 3 AI core skills; response rate 0.41.
+CAND_0045141,9,0.750014,Data Scientist with 5.3 yrs; 4 AI core skills; response rate 0.44.
+CAND_0003917,10,0.740404,Senior Data Engineer with 7.3 yrs; 1 AI core skills; response rate 0.56.
+CAND_0078669,11,0.739754,ML Engineer with 6.3 yrs; 3 AI core skills; response rate 0.49.
+CAND_0002876,12,0.735573,Software Engineer with 5.7 yrs; 3 AI core skills; response rate 0.79.
+CAND_0039831,13,0.731230,Senior Data Engineer with 6.4 yrs; 4 AI core skills; response rate 0.78.
+CAND_0000422,14,0.727461,AI Research Engineer with 6.3 yrs; 4 AI core skills; response rate 0.79.
+CAND_0074621,15,0.709463,Data Scientist with 5.2 yrs; 4 AI core skills; response rate 0.74.
+CAND_0007675,16,0.706909,Senior Data Engineer with 7.1 yrs; 2 AI core skills; response rate 0.52.
+CAND_0027083,17,0.701661,Senior Data Engineer with 4.7 yrs; 2 AI core skills; response rate 0.33.
+CAND_0057871,18,0.700837,Senior Software Engineer with 7.7 yrs; 2 AI core skills; response rate 0.28.
+CAND_0005193,19,0.699596,Senior Software Engineer with 6.2 yrs; 2 AI core skills; response rate 0.82.
+CAND_0033655,20,0.688938,Backend Engineer with 6.7 yrs; 3 AI core skills; response rate 0.39.
+CAND_0085525,21,0.688295,Software Engineer with 5.3 yrs; 2 AI core skills; response rate 0.25.
+CAND_0008392,22,0.686895,Senior Software Engineer with 4.2 yrs; 2 AI core skills; response rate 0.71.
+CAND_0028425,23,0.681687,Software Engineer with 4.8 yrs; 4 AI core skills; response rate 0.41.
+CAND_0025861,24,0.678029,Data Analyst with 6.1 yrs; 2 AI core skills; response rate 0.45.
+CAND_0039327,25,0.672764,Analytics Engineer with 6.9 yrs; 1 AI core skills; response rate 0.44.
+CAND_0048544,26,0.666114,Analytics Engineer with 4.6 yrs; 3 AI core skills; response rate 0.76.
+CAND_0031068,27,0.664928,AI Specialist with 4.5 yrs; 4 AI core skills; response rate 0.38.
+CAND_0011759,28,0.664016,Senior Software Engineer with 6.7 yrs; 3 AI core skills; response rate 0.59.
+CAND_0043401,29,0.660956,Data Analyst with 6.1 yrs; 2 AI core skills; response rate 0.39.
+CAND_0010638,30,0.656489,Data Analyst with 7.4 yrs; 2 AI core skills; response rate 0.79.
+CAND_0089498,31,0.654892,AI Specialist with 5.8 yrs; 5 AI core skills; response rate 0.40.
+CAND_0095619,32,0.654710,NLP Engineer with 15.6 yrs; 8 AI core skills; response rate 0.90.
+CAND_0078363,33,0.652812,Backend Engineer with 6.8 yrs; 2 AI core skills; response rate 0.76.
+CAND_0080369,34,0.652748,Analytics Engineer with 6.1 yrs; 2 AI core skills; response rate 0.34.
+CAND_0041402,35,0.651931,AI Specialist with 6.3 yrs; 5 AI core skills; response rate 0.44.
+CAND_0030061,36,0.649300,Data Analyst with 5.3 yrs; 2 AI core skills; response rate 0.71.
+CAND_0069220,37,0.647439,ML Engineer with 5.6 yrs; 5 AI core skills; response rate 0.50.
+CAND_0056805,38,0.645176,Analytics Engineer with 7.9 yrs; 1 AI core skills; response rate 0.25.
+CAND_0060215,39,0.644596,Senior Data Engineer with 7.8 yrs; 2 AI core skills; response rate 0.59.
+CAND_0007270,40,0.644452,Software Engineer with 6.6 yrs; 1 AI core skills; response rate 0.64.
+CAND_0011967,41,0.644192,Data Engineer with 6.9 yrs; 2 AI core skills; response rate 0.29.
+CAND_0079891,42,0.643479,Analytics Engineer with 7.3 yrs; 1 AI core skills; response rate 0.27.
+CAND_0048904,43,0.642346,Analytics Engineer with 7.6 yrs; 2 AI core skills; response rate 0.59.
+CAND_0089917,44,0.641265,Data Engineer with 5.3 yrs; 4 AI core skills; response rate 0.51.
+CAND_0072734,45,0.640785,Senior Data Engineer with 7.1 yrs; 1 AI core skills; response rate 0.78.
+CAND_0073982,46,0.638388,Data Scientist with 7.0 yrs; 6 AI core skills; response rate 0.65.
+CAND_0013755,47,0.632047,Senior Software Engineer with 5.8 yrs; 2 AI core skills; response rate 0.74.
+CAND_0002665,48,0.631163,Software Engineer with 6.5 yrs; 1 AI core skills; response rate 0.70.
+CAND_0074712,49,0.630151,Analytics Engineer with 5.2 yrs; 2 AI core skills; response rate 0.59.
+CAND_0033816,50,0.628348,Senior Data Engineer with 7.9 yrs; 1 AI core skills; response rate 0.48.
+CAND_0026411,51,0.628344,Software Engineer with 6.2 yrs; 2 AI core skills; response rate 0.40.
+CAND_0042596,52,0.626643,Analytics Engineer with 5.2 yrs; 3 AI core skills; response rate 0.72.
+CAND_0026913,53,0.624615,AI Specialist with 3.9 yrs; 3 AI core skills; response rate 0.87.
+CAND_0040750,54,0.623584,Data Analyst with 6.2 yrs; 1 AI core skills; response rate 0.69.
+CAND_0064571,55,0.621748,Backend Engineer with 7.4 yrs; 3 AI core skills; response rate 0.59.
+CAND_0029528,56,0.617893,Senior Software Engineer with 6.0 yrs; 3 AI core skills; response rate 0.55.
+CAND_0033775,57,0.617261,Senior Data Engineer with 7.3 yrs; 3 AI core skills; response rate 0.58.
+CAND_0007241,58,0.616036,Backend Engineer with 7.2 yrs; 4 AI core skills; response rate 0.51.
+CAND_0033397,59,0.611968,Senior Data Engineer with 7.3 yrs; 1 AI core skills; response rate 0.56. Key skill: Figma.
+CAND_0063209,60,0.607989,Software Engineer with 6.0 yrs; 3 AI core skills; response rate 0.43.
+CAND_0040855,61,0.606661,Analytics Engineer with 4.5 yrs; 2 AI core skills; response rate 0.68.
+CAND_0036973,62,0.603401,AI Research Engineer with 6.2 yrs; 3 AI core skills; response rate 0.31.
+CAND_0065396,63,0.600778,AI Specialist with 6.0 yrs; 5 AI core skills; response rate 0.27.
+CAND_0023646,64,0.598093,Senior Data Engineer with 6.7 yrs; 1 AI core skills; response rate 0.34.
+CAND_0049615,65,0.595689,ML Engineer with 5.1 yrs; 3 AI core skills; response rate 0.28.
+CAND_0034925,66,0.593457,Data Engineer with 7.0 yrs; 2 AI core skills; response rate 0.40.
+CAND_0038046,67,0.584488,Data Engineer with 4.3 yrs; 1 AI core skills; response rate 0.49.
+CAND_0075409,68,0.584030,Junior ML Engineer with 3.2 yrs; 3 AI core skills; response rate 0.81.
+CAND_0099145,69,0.583538,Senior Software Engineer with 6.2 yrs; 2 AI core skills; response rate 0.62.
+CAND_0082333,70,0.582198,Data Engineer with 5.7 yrs; 2 AI core skills; response rate 0.59.
+CAND_0062403,71,0.581192,Backend Engineer with 5.1 yrs; 2 AI core skills; response rate 0.33.
+CAND_0014894,72,0.580129,Senior Software Engineer with 7.3 yrs; 3 AI core skills; response rate 0.62.
+CAND_0002548,73,0.580040,Analytics Engineer with 7.0 yrs; 2 AI core skills; response rate 0.49.
+CAND_0000390,74,0.578552,Backend Engineer with 6.6 yrs; 2 AI core skills; response rate 0.67.
+CAND_0078634,75,0.577351,Senior Software Engineer with 5.0 yrs; 1 AI core skills; response rate 0.24.
+CAND_0054050,76,0.576528,Software Engineer with 7.2 yrs; 3 AI core skills; response rate 0.36.
+CAND_0011757,77,0.575609,Junior ML Engineer with 4.1 yrs; 3 AI core skills; response rate 0.63.
+CAND_0044154,78,0.574684,Senior Software Engineer with 7.1 yrs; 3 AI core skills; response rate 0.32.
+CAND_0068139,79,0.572731,Data Engineer with 7.1 yrs; 2 AI core skills; response rate 0.18.
+CAND_0011293,80,0.566259,Senior Software Engineer with 5.1 yrs; 4 AI core skills; response rate 0.45.
+CAND_0049978,81,0.559334,Senior Software Engineer (ML) with 6.6 yrs; 5 AI core skills; response rate 0.71.
+CAND_0064427,82,0.557534,Analytics Engineer with 6.6 yrs; 2 AI core skills; response rate 0.61.
+CAND_0033376,83,0.554892,Data Engineer with 4.6 yrs; 2 AI core skills; response rate 0.28.
+CAND_0031418,84,0.552901,Senior Data Engineer with 7.2 yrs; 2 AI core skills; response rate 0.30.
+CAND_0075541,85,0.550800,Analytics Engineer with 6.7 yrs; 2 AI core skills; response rate 0.17.
+CAND_0062969,86,0.546773,Analytics Engineer with 4.1 yrs; 3 AI core skills; response rate 0.40.
+CAND_0094049,87,0.535727,Senior Software Engineer with 8.0 yrs; 2 AI core skills; response rate 0.19.
+CAND_0003420,88,0.526795,Data Engineer with 7.3 yrs; 2 AI core skills; response rate 0.63.
+CAND_0001337,89,0.522398,Backend Engineer with 4.6 yrs; 3 AI core skills; response rate 0.43.
+CAND_0067414,90,0.514442,Senior Software Engineer with 6.6 yrs; 3 AI core skills; response rate 0.32.
+CAND_0078546,91,0.514055,Data Engineer with 5.7 yrs; 2 AI core skills; response rate 0.17.
+CAND_0040874,92,0.507996,Analytics Engineer with 5.3 yrs; 2 AI core skills; response rate 0.36.
+CAND_0068838,93,0.502787,Senior Software Engineer with 4.2 yrs; 3 AI core skills; response rate 0.31.
+CAND_0037396,94,0.499736,Backend Engineer with 4.4 yrs; 3 AI core skills; response rate 0.17.
+CAND_0078106,95,0.496274,Senior Software Engineer with 7.7 yrs; 0 AI core skills; response rate 0.62.
+CAND_0004517,96,0.492944,Data Analyst with 3.5 yrs; 2 AI core skills; response rate 0.71.
+CAND_0025961,97,0.480342,Senior Data Engineer with 6.0 yrs; 0 AI core skills; response rate 0.70.
+CAND_0084595,98,0.476267,Software Engineer with 3.8 yrs; 2 AI core skills; response rate 0.77.
+CAND_0093029,99,0.463948,Senior Data Engineer with 4.0 yrs; 4 AI core skills; response rate 0.19.
+CAND_0058716,100,0.462829,Data Analyst with 6.0 yrs; 0 AI core skills; response rate 0.41.

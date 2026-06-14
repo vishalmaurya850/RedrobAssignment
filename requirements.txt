@@ -1,0 +1,4 @@
+numpy==2.1.3
+
+# Sandbox demo (Streamlit app in app.py). Not needed to run rank.py.
+streamlit==1.39.0
